@@ -25,7 +25,7 @@ export default defineSchema({
     tier: v.union(v.literal("free"), v.literal("pro")),
     published: v.boolean(),
     featured: v.boolean(),
-    estimatedHours: v.boolean(),
+    estimatedHours: v.number(),
     tags: v.array(v.string()),
     tutorName: v.string(),
     tutorTitle: v.string(),
@@ -95,7 +95,7 @@ export default defineSchema({
     updatedAt: v.number()
   })
     .index("by_user_and_lesson", ["userId", "lessonId"])
-    .index("by_used_and_course", ["userId", "courseId"])
+    .index("by_user_and_course", ["userId", "courseId"])
     .index("by_user", ["userId"])
     .index("by_clerk_user_id", ["clerkUserId"]),
 

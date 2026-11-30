@@ -49,7 +49,7 @@ function getSuggestionChips(context: PageLearningContext): string[] {
       "What should I learn next?"
     ]
   }
-  if (context.pageType === "course") {
+  if (context.pageType === "courses") {
     return [
       "What will I learn in this course?",
       "Quiz me on this course",
@@ -458,7 +458,7 @@ export function LearnlyWidget() {
                     className="max-h-28 min-h-6 flex-1 resize-none bg-transparent text-sm text-[#111116] placeholder:text-[#71717A] focus:outline-none dark:text-[#FAFAF5] dark:placeholder:text-[#8C8CA1]"
                   />
                   <Button
-                    type="default"
+                    type="submit"
                     disabled={loading || input.trim().length === 0}
                     aria-label="Send message"
                     className="inline-flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-xl border-2 border-[#18181B] bg-[#FF5A36] text-[#111116] transition-colors hover:bg-[#FF6E4E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563EB] data-disabled:cursor-not-allowed data-disabled:opacity-45"

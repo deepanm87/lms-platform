@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { ClerkProvider } from '@clerk/nextjs'
-import { ConvexClientProvider } from '@/components/ConvexClientProvider'
+import ConvexClientProvider from '@/components/ConvexClientProvider'
 import { PageContextProvider } from '@/components/PageContextProvider'
 import { Navbar } from '@/components/Navbar'
 import { Footer } from '@/components/Footer'

@@ -11,7 +11,7 @@ function extractText(node: ReactNode): string {
     return String(node)
   }
   if (Array.isArray(node)) {
-    return node.map(extractType).join("")
+    return node.map(extractText).join("")
   }
   if (node && typeof node === "object" && "props" in node) {
     const props = (node as { props?: { children?: ReactNode }}).props

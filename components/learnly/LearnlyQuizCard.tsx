@@ -124,7 +124,7 @@ export function LearnlyQuizCard({ quiz }: LearnlyQuizCardProps) {
                     "border-[#18181B]/20 bg-[#FFFBF2] text-[#111116] hover:border-[#18181B] hover:bg-white dark:border-[#3A3A52] dark:bg-[#12121A] dark:text-[#FAFAF5] dark:hover:border-[#FFB800]"
                 
                   if (submitted) {
-                    if (isCorred) {
+                    if (isCorrect) {
                       cardClasses = "border-[#047857] bg-[#00B87C]/20 text-[#111116] dark:border-[#34D339] dark:bg-[#00B87C] dark:text-[#FAFAF5]"
                     } else if (isSelected && !isCorrect) {
                       cardClasses = "border-[#D93817] bg-[#FF5A36]/20 text-[#111116] dark:border-[#FF6B4A] dark:bg-[#FF5A36]/20 dark:text-[#FAFAF5]"

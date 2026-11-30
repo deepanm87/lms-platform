@@ -118,7 +118,7 @@ export function LandingSections() {
                       <Icon className="size-5" aria-hidden="true" />
                     </span>
                     <span className="font-mono text-xs font-bold text-[#52525B] dark:text-[#B4B4C6]">
-                      {feature.step}
+                      {feature.stop}
                     </span>
                   </div>
                   <h3 className="mt-5 text-lg font-extrabold text-[#111116] dark:text-[#FAFAF5]">

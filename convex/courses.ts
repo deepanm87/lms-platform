@@ -62,7 +62,7 @@ export const listPublished = query({
           .take(100);
         const lessons = await ctx.db
           .query("lessons")
-          .withIndex("by_course", (q) => q.eq("courseId", course._id))
+          .withIndex("by_courses", (q) => q.eq("courseId", course._id))
           .take(500);
         const freePreviewCount = lessons.filter(
           (l) => course.tier === "free" || l.isFreePreview,
@@ -116,7 +116,7 @@ export const getCourseBySlug = query({
 
     const allLessons = await ctx.db
       .query("lessons")
-      .withIndex("by_course", (q) => q.eq("courseId", course._id))
+      .withIndex("by_courses", (q) => q.eq("courseId", course._id))
       .take(500);
 
     const enrollment = identity
@@ -219,7 +219,7 @@ export const getLessonBySlug = query({
 
     const allLessons = await ctx.db
       .query("lessons")
-      .withIndex("by_course", (q) => q.eq("courseId", course._id))
+      .withIndex("by_courses", (q) => q.eq("courseId", course._id))
       .take(500);
 
     const enrollment = identity
@@ -370,7 +370,7 @@ export const getCatalogSnapshot = query({
           .take(50);
         const lessons = await ctx.db
           .query("lessons")
-          .withIndex("by_course", (q) => q.eq("courseId", course._id))
+          .withIndex("by_courses", (q) => q.eq("courseId", course._id))
           .take(200);
         return {
           id: course._id,
@@ -462,7 +462,7 @@ export const listAllAdmin = query({
           .take(100);
         const lessons = await ctx.db
           .query("lessons")
-          .withIndex("by_course", (q) => q.eq("courseId", course._id))
+          .withIndex("by_courses", (q) => q.eq("courseId", course._id))
           .take(500);
         const enrollments = await ctx.db
           .query("enrollments")
@@ -496,7 +496,7 @@ export const getCourseAdmin = query({
 
     const allLessons = await ctx.db
       .query("lessons")
-      .withIndex("by_course", (q) => q.eq("courseId", course._id))
+      .withIndex("by_courses", (q) => q.eq("courseId", course._id))
       .take(500);
 
     return {
@@ -624,7 +624,7 @@ export const deleteCourse = mutation({
     await requireAdmin(ctx);
     const lessons = await ctx.db
       .query("lessons")
-      .withIndex("by_course", (q) => q.eq("courseId", args.courseId))
+      .withIndex("by_courses", (q) => q.eq("courseId", args.courseId))
       .take(500);
     for (const lesson of lessons) {
       await ctx.db.delete("lessons", lesson._id);

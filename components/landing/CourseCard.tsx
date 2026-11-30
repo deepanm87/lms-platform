@@ -53,6 +53,9 @@ export function CourseCard({ course }: { course: CourseCardItem }) {
         <Image 
           src={course.thumbnailUrl}
           alt={course.title}
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          unoptimized
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-104 motion-reduce:transition-none"
         />
         <div className="absolute inset-0 bg-linear-to-t from-[#111116]/75 via-[#111116]/15 to-transparent" />
