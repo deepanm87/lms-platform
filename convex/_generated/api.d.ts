@@ -9,6 +9,7 @@
  */
 
 import type * as courses from "../courses.js";
+import type * as enrollments from "../enrollments.js";
 import type * as lib_auth from "../lib/auth.js";
 
 import type {
@@ -19,6 +20,7 @@ import type {
 
 declare const fullApi: ApiFromModules<{
   courses: typeof courses;
+  enrollments: typeof enrollments;
   "lib/auth": typeof lib_auth;
 }>;
 

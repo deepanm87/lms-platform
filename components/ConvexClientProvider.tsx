@@ -41,7 +41,7 @@ function useClerkAuthForConvex() {
 
   const fetchAccessToken = useCallback(
     async ({ forceRefreshToken }: { forceRefreshToken: boolean }) => {
-      const signatureChanged = 
+      const signatureChanged =
         lastFetchedSignatureRef.current !== null &&
         lastFetchedSignatureRef.current !== signature
       lastFetchedSignatureRef.current = signature
@@ -79,7 +79,7 @@ function AppToaster() {
     >
       {item => {
         const type = item.type
-        const badgeAccent = 
+        const badgeAccent =
           type === "success"
             ? "bg-[#00B87C] text-[#111116]"
             : type === "error"
@@ -88,7 +88,7 @@ function AppToaster() {
                 ? "bg-[#18181B] text-[#111116]"
                 : "bg-[#2563EB] text-white"
 
-        const borderAccent = 
+        const borderAccent =
           type === "success"
             ? "border-[#18181B] dark:border-[#00B87C]/70"
             : type === "error"

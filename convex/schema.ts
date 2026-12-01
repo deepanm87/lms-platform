@@ -77,7 +77,7 @@ export default defineSchema({
   enrollments: defineTable({
     userId: v.string(),
     clerkUserId: v.string(),
-    courseId: v.string(),
+    courseId: v.id("courses"),
     enrolledAt: v.number()
   })
     .index("by_user_and_course", ["userId", "courseId"])

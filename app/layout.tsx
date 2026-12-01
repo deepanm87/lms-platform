@@ -40,7 +40,7 @@ export default function RootLayout({
       lang="en"
       className={`${bricolageGrotesque.variable} ${plusJakartaSans.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col selection:bg-[#FFB800] selection:text-[#111116]">
+      <body suppressHydrationWarning className="min-h-full flex flex-col selection:bg-[#FFB800] selection:text-[#111116]">
         <ClerkProvider>
           <ConvexClientProvider>
             <PageContextProvider>
